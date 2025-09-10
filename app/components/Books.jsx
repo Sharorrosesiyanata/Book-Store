@@ -1,4 +1,4 @@
-"use client";
+'use client';
 
 import { useState, useEffect } from 'react';
 import AddBook from './AddBook';
@@ -66,7 +66,7 @@ export default function Books() {
   return (
     <div className="container mx-auto px-4 py-8">
       <div className="flex flex-col md:flex-row justify-between items-center mb-8">
-        <h1 className="text-3xl font-bold mb-4 md:mb-0">Book Collection</h1>
+        <h1 className="text-3xl font-bold mb-4 md:mb-0">Books Collection</h1>
         
         <div className="flex flex-col md:flex-row gap-4 w-full md:w-auto">
           {/* Search Bar */}
